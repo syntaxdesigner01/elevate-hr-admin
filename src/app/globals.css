@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #efeffc;
+  --color-brand-100: #e0e0f8;
+  --color-brand-200: #c6c6f3;
+  --color-brand-300: #a2a2eb;
+  --color-brand-400: #8181e4;
+  --color-brand-500: #6262de;
+  --color-brand-600: #4444e2;
+  --color-brand-700: #3838bb;
+  --color-brand-800: #2f2f9a;
+  --color-brand-900: #29297d;
+}
+
+body {
+  background-color: #f8fafc;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
